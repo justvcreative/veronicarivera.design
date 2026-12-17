@@ -7,7 +7,8 @@ export default defineConfig({
   site: 'https://veronicarivera.design',
   output: 'static',
   trailingSlash: 'ignore',
-  build: { format: 'directory' },
+  // Styles go inside each page, so a page can't show before its CSS arrives (layout shift seen in Cloudflare).
+  build: { format: 'directory', inlineStylesheets: 'always' },
   integrations: [mdx()],
   devToolbar: { enabled: false },
 });
