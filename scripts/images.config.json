@@ -47,5 +47,20 @@
   "solar-step-1": { "src": "solar-step-1.png", "w": 960 },
   "solar-step-2": { "src": "solar-step-2.png", "w": 960 },
   "solar-step-3": { "src": "solar-step-3.png", "w": 960 },
-  "solar-step-4": { "src": "solar-step-4.png", "w": 960 }
+  "solar-step-4": { "src": "solar-step-4.png", "w": 960 },
+
+  "next-book-sequence": { "src": "next-book-sequence.png", "w": 720 },
+  "next-hero": { "src": "next-hero.png", "w": 1530 },
+  "next-page-map": { "src": "next-page-map.png", "w": 960 },
+  "next-responsive": { "src": "next-responsive.png", "w": 960 },
+  "next-slide-1": { "src": "next-slide-1.png", "w": 960 },
+  "next-slide-2": { "src": "next-slide-2.png", "w": 960 },
+  "next-slide-3": { "src": "next-slide-3.png", "w": 960 },
+  "next-slide-4": { "src": "next-slide-4.png", "w": 960 },
+  "next-slide-5": { "src": "next-slide-5.png", "w": 960 },
+  "next-slide-6": { "src": "next-slide-6.png", "w": 960 },
+  "next-stages": { "src": "next-stages.png", "w": 720 },
+  "next-step-book": { "src": "next-step-book.png", "w": 960 },
+  "next-step-copy": { "src": "next-step-copy.png", "w": 960 },
+  "work-next-chapter": { "src": "work-next-chapter.png", "w": 564 }
 }

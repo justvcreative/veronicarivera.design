@@ -1,0 +1,187 @@
+---
+title: "The Next Chapter: A Campaign Site That Opens Like a Book"
+description: "How Veronica Rivera led the UI design of a storytelling campaign site for Atria Senior Living, where each resident's story opens like a book."
+order: 4
+next: vida-solar
+teaser: "The Next Chapter: a campaign site where every resident's story opens like a book"
+card:
+  title: "The Next Chapter"
+  eyebrow: "Case study · Campaign design"
+  summary: "Led the UI design of a campaign site where each resident's story opens like a book, in about four weeks."
+  image: work-next-chapter
+  alt: "Three book covers with portraits of Atria residents Nanci, Sarah and Ira, under the title The Next Chapter."
+  tags: ["Campaign design", "Interaction design"]
+hero:
+  eyebrow: "Case study · Campaign design · Interaction design"
+  title: "A Campaign Site That Opens Like a Book"
+  lead: "As Lead Designer, I had about four weeks to turn a creative direction into a working interface: a campaign site for Atria Senior Living where residents' stories open like books."
+  image: next-hero
+  imageAlt: "Three book covers with portraits of Atria residents Nanci, Sarah and Ira, beside the title The Next Chapter and a lime bookmark ribbon."
+  visual: framed
+sections:
+  - { id: overview, title: "Overview" }
+  - { id: challenge, title: "The challenge" }
+  - { id: solution, title: "The solution" }
+  - { id: process, title: "Process" }
+  - { id: release, title: "A staged release" }
+  - { id: impact, title: "Impact" }
+  - { id: learned, title: "What I learned" }
+---
+
+<Section id="overview" n="01" title="Overview">
+
+The Next Chapter was a 2021 campaign site for Atria Senior Living. It shared the stories of older adults living in Atria communities, with a focus on redefining aging, staying active and celebrating the chapters people write later in life. I led the UI design, working with the Digital Creative Director who brought me the project.
+
+<ProjectDetails items={[
+  { label: "Role", value: "Lead Designer: UI design, low-fidelity mockups, prototype, book interaction UI and microcopy" },
+  { label: "Timeline", value: "4 to 6 weeks in 2021 · about 4 weeks of design" },
+  { label: "Team", value: "Digital Creative Director, Brand Creative Team, project manager, Scrum Master, digital copywriter and two software developers" },
+  { label: "Tools", value: "Balsamiq · Figma" },
+]} />
+
+<Caption>The original design files are gone. The images here come from a working recreation built in 2026 from a public archive of the site. Layout, colors, photos and copy were recovered; the fonts are close substitutes, and the interactions were rebuilt. The community search bar comes from my 2022 component library.</Caption>
+
+<Stats items={[
+  { value: "About 4 weeks", label: "of design, in two-week sprints" },
+  { value: "3 stories", label: "each presented as a book that opens into a video" },
+  { value: "2 next steps", label: "find a community now, or sign up by email and stay in touch" },
+]} />
+
+</Section>
+
+<Section id="challenge" n="02" title="The challenge">
+
+The business goal was to help people find an Atria community near them. Choosing one is a big decision, though, and many visitors wouldn't be ready. For them, the goal was an email sign-up. The page had to serve both without letting either one crowd out the stories.
+
+It was also a high-priority rush. Billie Jean King, who talks with each resident in the videos, had a new autobiography out. That July, she and the rest of the Original 9 had become the first group inducted into the International Tennis Hall of Fame. We had four to six weeks for the whole project.
+
+And the content wasn't finished. Only Sarah's video was ready at launch. Nanci's and Ira's would follow once they were filmed, so the page had to work with one story and still work with three.
+
+<Callout label="The question I set out to answer">
+How might we make each resident's story feel worth opening, then offer a next step that fits how ready someone is?
+</Callout>
+
+</Section>
+
+<Section id="solution" n="03" title="The solution">
+
+The book idea came from the Digital Creative Director and the Brand Creative Team. My job was to make it work as an interface. The intro sits on a page with a folded corner and a bookmark ribbon. Each resident gets a book cover with their portrait on it. Select the cover and the book opens into their video.
+
+The two next steps sit at different distances from the story. Find a Community stays in the header as you scroll, and returns in the About Atria section and the footer. Email sign-up appears beside the stories, for people who want to stay in touch first.
+
+<Figure img="next-book-sequence" alt="Four frames of the book interaction: Sarah's closed cover beside her story, the cover lifting, the page turning, and the open spread where her video played.">
+The book opening, frame by frame. The turn is rebuilt from the original behavior, and a still photo stands in for the video.
+</Figure>
+
+<Slideshow label="Campaign screens" slides={[
+  { img: "next-slide-1", title: "A story you can judge by its cover", caption: "Each story pairs a short introduction with a portrait set as a book cover. A gold frame and a small open-book icon hint that there is something inside.", alt: "Sarah's story section: a photo, the headline Meet an artist who's painting her life with colorful connections, a Watch Sarah's video button, and her portrait as a book cover." },
+  { img: "next-slide-2", title: "The turn", caption: "The page dims and the cover swings open from its spine, so the move from reading to watching feels like one action.", alt: "Sarah's book cover mid-turn over a dimmed page." },
+  { img: "next-slide-3", title: "The story inside", caption: "The open spread held the video, with one clear way to close it and return to the same place on the page.", alt: "The open book spread with a still photo where Sarah's video played, and a Close button." },
+  { img: "next-slide-4", title: "Coming Soon, with something to do", caption: "Stories without a video still got a full introduction. Subscribe took the place of Watch, so there was always a next step.", alt: "Nanci's story section marked Coming Soon, with a note that her video is on the way and a Subscribe button." },
+  { img: "next-slide-5", title: "One field to subscribe", caption: "The pop-up asks for an email and nothing else, and says exactly what will arrive.", alt: "The subscribe pop-up titled Be the first to see exciting updates, with one email field, a consent checkbox and a Send button." },
+  { img: "next-slide-6", title: "A giveaway that fits the theme", caption: "The second sign-up offered a signed book and a gift box, with the same short form. This contest closed in December 2021.", alt: "The giveaway section: a photo of a gift box, mug, notebook and book beside a one-field email form showing an error message." },
+]} />
+
+</Section>
+
+<Section id="process" n="04" title="Process">
+
+We worked in two-week sprints, with design running one sprint ahead of development. That gave me about four weeks to go from rough mockups to a prototype, while the developers followed close behind.
+
+<Steps>
+<Step n={1} total={5} title="From creative direction to layout" img="next-page-map" contain summary="I turned the creative direction into low-fidelity mockups in Balsamiq and settled the page order with the Digital Creative Director." alt="The whole campaign page in three columns: intro, three stories, giveaway, About Atria, Share Your Story and footer.">
+
+I turned the creative direction into low-fidelity mockups in Balsamiq and settled the page order with the Digital Creative Director.
+
+- Stories come first, then the giveaway, then Atria itself
+- Agreeing on the order early kept later reviews focused on content
+
+</Step>
+<Step n={2} total={5} title="Prototype and sprint review" img="next-slide-1" contain summary="I designed the page in Figma and presented a high-fidelity prototype at the end of the sprint." alt="Sarah's story section: a photo, headline, short introduction and video button beside her portrait on a book cover.">
+
+I designed the page in Figma and presented a high-fidelity prototype at the end of the sprint.
+
+- Reviewed with leaders from digital innovation, marketing, brand and software engineering, along with the project team
+- The response was mostly positive, and most of the feedback was about content
+
+</Step>
+<Step n={3} total={5} title="The book interaction" img="next-step-book" summary="I designed the interface for the book, and worked with our two software developers to vet JavaScript options for building it." alt="The book partway through opening, with the left page still turning.">
+
+I designed the interface for the book, and worked with our two software developers to vet JavaScript options for building it. My front-end training helped me judge what was realistic to build, so I could design something the team could make.
+
+- Covered the closed, opening, open and close states
+
+</Step>
+<Step n={4} total={5} title="Photos for every screen" img="next-responsive" contain summary="I worked with engineering so each screen size showed a version of the photo that suited it." alt="Sarah's story on desktop, with text and book cover side by side, and on a phone, where they stack in one column.">
+
+I worked with engineering so each screen size showed a version of the photo that suited it.
+
+- Reworked crops that didn't hold up at certain breakpoints
+- Designed with stock placeholders until the final photography arrived
+
+</Step>
+<Step n={5} total={5} title="Words that kept moving" img="next-step-copy" summary="I wrote the microcopy, while our digital copywriter wrote the stories and campaign copy." alt="A close view of the subscribe pop-up's headline, email label, consent text and Send button.">
+
+I wrote the microcopy, while our digital copywriter wrote the stories and campaign copy.
+
+- Adjusted the layouts through several rounds of copy
+- The two software developers wrote all of the production code
+
+</Step>
+</Steps>
+
+### Bringing brand and digital together
+
+The brand palette was defined in Pantone (PMS) inks, which are made for print. I walked our brand partners through how those colors translate to HEX values on a screen, and why some pairs don't have enough contrast to read comfortably. That gave us a shared basis for choosing colors.
+
+The campaign also drew on the <Link href="/work/atria-senior-living/">multi-brand design system</Link> I was building for Atria. We moved the components it needed up the roadmap, so the work served both projects.
+
+<Callout label="The hardest part: responsive images">
+Every photo had to work as a wide scene, a book cover and a narrow phone crop, and the final images arrived while I was still designing. I used placeholders to keep moving, then worked through the crops with engineering, one breakpoint at a time.
+</Callout>
+
+</Section>
+
+<Section id="release" n="05" title="A staged release">
+
+Filming set the schedule, so the page changed as the campaign ran. Each time a video was ready, that resident moved to the top, Coming Soon gave way to Watch, and the intro photo changed.
+
+<Figure img="next-stages" alt="The stories section in October 2021, led by Sarah with Nanci and Ira marked Coming Soon, beside December 2021, led by Ira with all three videos available.">
+October: Sarah leads and two stories are on the way. December: Ira leads and every book opens. Both versions were confirmed from archived captures of the site.
+</Figure>
+
+Because every story used the same layout, a new lead story needed no new design. The sections swapped places and sides, and the page still read as one piece.
+
+</Section>
+
+<Section id="impact" n="06" title="Impact">
+
+Interest grew on both of the campaign's goals: finding a community and staying in touch.
+
+<Outcomes items={[
+  { value: "Sign-ups went up", label: "More people signed up for the newsletter, the next step for anyone not ready to choose a community." },
+  { value: "So did tours and engagement", label: "Community tours and social media engagement also increased." },
+  { value: "More investment in the design system", label: "The campaign helped make the case for extra budget for Atria's multi-brand design system." },
+  { value: "A stronger voice for digital design", label: "The Digital Creative Team gained more ownership of its work and was recognized as the subject matter expert for digital." },
+  { value: "A new accessibility team", label: "After this project, I founded Atria's accessibility team with a software engineer, and the company invested in it." },
+  { value: "Training across the company", label: "Atria also funded W3C accessibility certification for developers, copywriters, social media and email marketing assistants, me and our VP of Digital Innovation." },
+]} />
+
+</Section>
+
+<Section id="learned" n="07" title="What I learned">
+
+The biggest lesson was to teach the why, not just the rule. People backed the work once they understood the reasons behind it.
+
+<Cards kind="learning" items={[
+  { title: "Show what digital can do.", text: "A website isn't a printed piece on a screen. It can change as a story unfolds, and it gives people a next step right away." },
+  { title: "Explain who accessibility helps.", text: "“This fails contrast” is a rule. “Some of our readers won't be able to read this” is a reason, and it matters even more when your audience is older adults." },
+  { title: "Bring leaders in early.", text: "Leaders from marketing, brand, digital and engineering saw the prototype at the sprint review. They could respond to something real before it was built." },
+  { title: "Let the work make the case.", text: "The finished campaign helped earn more budget for the design system and more trust in the digital team." },
+]} />
+
+<Callout label="What I'd do differently">
+Rebuilding the page showed me accessibility gaps to close. White text on the lime buttons reached only 1.66:1 on hover, the book and menu couldn't be opened from a keyboard, and the consent box came pre-checked. The recreation fixes all three. At Atria, the accessibility team I founded after this project took that work further.
+</Callout>
+
+</Section>
