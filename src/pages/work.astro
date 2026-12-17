@@ -4,7 +4,7 @@ import CaseStudyCard from '../components/CaseStudyCard.astro';
 import CallToAction from '../components/CallToAction.astro';
 import { getCollection } from 'astro:content';
 
-// Order: Vida Solar, JCPS, Atria. Each card goes into the shorter column (masonry).
+// Order: Vida Solar, JCPS, Atria, The Next Chapter. Each card goes into the shorter column (masonry).
 const studies = (await getCollection('caseStudies')).sort((a, b) => a.data.order - b.data.order);
 ---
 <Base title="Work" current="Work" description="Case studies by Veronica Rivera: product design, brand identity and design systems.">
@@ -65,14 +65,24 @@ const studies = (await getCollection('caseStudies')).sort((a, b) => a.data.order
         cols[target].appendChild(item);
         heights[target] += item.getBoundingClientRect().height;
       });
-      // Parallax: the shorter (left) column lags behind the right one as you scroll, so the two drift apart.
-      cols[0].dataset.parallax = '0.18';
-      cols[0].dataset.parallaxMax = '160';
-      cols[0].dataset.parallaxMode = 'scroll';
-      cols[0].dataset.parallaxMin = '1200';
+    };
+    // Parallax: the shorter column lags behind the longer one as you scroll. It only drifts as far as
+    // the height difference, so it never slides under the section below, however many cards there are.
+    const drift = () => {
+      const cols = Array.from(grid.querySelectorAll<HTMLElement>('.masonry__col'));
+      if (cols.length === 2) {
+        const [left, right] = cols.map((c) => c.offsetHeight);
+        const short = left <= right ? 0 : 1;
+        Object.assign(cols[short].dataset, { parallax: '0.18', parallaxMax: String(Math.min(160, Math.abs(left - right))), parallaxMode: 'scroll', parallaxMin: '1200' });
+        delete cols[1 - short].dataset.parallax;
+        cols[1 - short].style.transform = '';
+      }
+      refreshParallax();
     };
     layout();
-    refreshParallax();
-    mq.addEventListener('change', () => { layout(); refreshParallax(); });
+    drift();
+    mq.addEventListener('change', () => { layout(); drift(); });
+    window.addEventListener('resize', drift);
+    document.fonts.ready.then(drift);
   }
 </script>
